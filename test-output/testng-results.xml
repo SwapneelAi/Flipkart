@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-17T20:41:32 IST" name="Flifkart Automation Web" finished-at="2026-06-17T20:43:25 IST" duration-ms="113653">
+    <groups>
+    </groups>
+    <test started-at="2026-06-17T20:41:32 IST" name="FlifKart" finished-at="2026-06-17T20:43:25 IST" duration-ms="113653">
+      <class name="tests.HomePageTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.HomePageTest@5f9edf14]" started-at="2026-06-17T20:41:32 IST" name="setup" finished-at="2026-06-17T20:41:35 IST" duration-ms="3548" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="tc01_PageLoadsAndSliderVisibleTest()[pri:0, instance:tests.HomePageTest@5f9edf14]" started-at="2026-06-17T20:41:35 IST" name="tc01_PageLoadsAndSliderVisibleTest" finished-at="2026-06-17T20:41:36 IST" duration-ms="982" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc01_PageLoadsAndSliderVisibleTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HomePageTest@5f9edf14]" started-at="2026-06-17T20:41:36 IST" name="tearDown" finished-at="2026-06-17T20:41:36 IST" duration-ms="222" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.HomePageTest -->
+      <class name="tests.MobilePageTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.MobilePageTest@c667f46]" started-at="2026-06-17T20:41:36 IST" name="setup" finished-at="2026-06-17T20:41:39 IST" duration-ms="2622" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testMobile()[pri:0, instance:tests.MobilePageTest@c667f46]" started-at="2026-06-17T20:41:39 IST" name="testMobile" finished-at="2026-06-17T20:43:25 IST" duration-ms="105715" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMobile -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.MobilePageTest@c667f46]" started-at="2026-06-17T20:43:25 IST" name="tearDown" finished-at="2026-06-17T20:43:25 IST" duration-ms="509" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.MobilePageTest -->
+    </test> <!-- FlifKart -->
+  </suite> <!-- Flifkart Automation Web -->
+</testng-results>

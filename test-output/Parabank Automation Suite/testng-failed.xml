@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="1" name="Failed suite [Parabank Automation Suite]" guice-stage="DEVELOPMENT" verbose="2">
+  <test thread-count="1" name="FashionTest(failed)" verbose="2">
+    <classes>
+      <class name="tests.FashionTest">
+        <methods>
+          <include name="clicOnFashionIcon"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- tests.FashionTest -->
+    </classes>
+  </test> <!-- FashionTest(failed) -->
+</suite> <!-- Failed suite [Parabank Automation Suite] -->
