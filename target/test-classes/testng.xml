@@ -13,6 +13,7 @@
 		<classes>
 			<class name="tests.HomePageTest" />
 			<class name="tests.MobilePageTest" />
+			<class name="tests.FashionTest" />
 		</classes>
 	</test>
 </suite>
